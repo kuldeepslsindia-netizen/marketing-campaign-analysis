@@ -43,4 +43,4 @@ This project will use a fictional marketing campaign dataset containing advertis
 In Progress
 
 ## Author
-MBA Marketing Student
+Kuldeep Shaw
